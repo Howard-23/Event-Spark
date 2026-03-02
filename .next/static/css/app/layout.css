@@ -1,0 +1,69 @@
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[3].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[3].oneOf[7].use[3]!./app/layout.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+.layout_body__cATa0 {
+  --bg: #0f1724;
+  --surface: #0b1220;
+  --accent: #ff6b6b;
+  --muted: #9aa4b2;
+  color: white;
+  background: linear-gradient(180deg, #071020 0%, #0f1724 100%);
+  font-family: Inter, system-ui, Arial, sans-serif;
+  min-height: 100vh;
+}
+.layout_header__F4njZ {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.02), transparent);
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+.layout_brand__KiKaq {
+  font-weight: 700;
+  font-size: 20px;
+}
+.layout_nav__KLFKz a {
+  color: var(--muted);
+  margin-left: 18px;
+  text-decoration: none;
+}
+.layout_main__AIx7Y {
+  padding: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.layout_footer__Cr2EE {
+  padding: 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/*!***********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[3].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[3].oneOf[12].use[3]!./app/globals.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************/
+:root{
+  --bg:#071020;
+  --panel:#0b1220;
+  --accent:#ff6b6b;
+  --muted:#9aa4b2;
+  --glass: rgba(255,255,255,0.03);
+}
+html,body,#root{height:100%}
+html,body{padding:0;margin:0}
+body{background:var(--bg);color:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{cursor:pointer}
+
+.container{max-width:1100px;margin:0 auto;padding:16px}
+
+/* small utility */
+.card{background:var(--panel);padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+@media (max-width:600px){
+  .container{padding:12px}
+}
+
